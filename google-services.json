@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "586176380257",
+    "project_id": "knockmedic-healthcare",
+    "storage_bucket": "knockmedic-healthcare.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:586176380257:android:592e381fcee0bf35149920",
+        "android_client_info": {
+          "package_name": "com.ajshukla179.knockmedic"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "586176380257-gmqmfrf3sh32e0tc6g8e7jkrvv3hb06d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ajshukla179.knockmedic",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "586176380257-e7th7jd1rh2p33o6230ghr0bea648bf3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5vGEOzxl3G92ZN0UbGR0abvHuTphia7o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "586176380257-e7th7jd1rh2p33o6230ghr0bea648bf3.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "586176380257-tkup0dt26smnluen4p1kns0ndvdel1a4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.ajshukla179.knockmedic"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
